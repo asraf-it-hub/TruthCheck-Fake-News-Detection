@@ -29,6 +29,24 @@ TruthCheck is a web application that verifies the authenticity of news articles 
    npm install
    ```
 
+3. Create a `.env` file by copying the example:
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Add your API keys to the `.env` file (see below for required APIs)
+
+## API Key Setup
+
+This project requires several API keys to function properly. You'll need to sign up for the following services and add the keys to your `.env` file:
+
+- OpenAI API Key: https://platform.openai.com/
+- The Guardian API Key: https://open-platform.theguardian.com/
+- NewsAPI Key: https://newsapi.org/
+- Mediastack API Key: https://mediastack.com/
+- AYLIEN API Key: https://aylien.com/
+- Reddit API Key: https://www.reddit.com/dev/
+
 ## Development Setup
 
 1. Start the development server:
