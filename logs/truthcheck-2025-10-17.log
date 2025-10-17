@@ -1,0 +1,2 @@
+{"timestamp":"2025-10-17T10:43:35.080Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-17T10:45:35.341Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}

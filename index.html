@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthCheck - Fake News Detection</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+    <!-- Solar system orbits and planets -->
+    <div class="planet-orbit planet-orbit-1"></div>
+    <div class="planet-orbit planet-orbit-2"></div>
+    <div class="planet-orbit planet-orbit-3"></div>
+    <div class="planet planet-1"></div>
+    <div class="planet planet-2"></div>
+    <div class="planet planet-3"></div>
+    
+    <div class="container">
+        <header class="glassmorphism-header">
+            <h1>TruthCheck</h1>
+            <p>Verify the authenticity of news articles</p>
+        </header>
+        
+        <main class="glassmorphism-main">
+            <div class="url-input-container">
+                <input type="url" id="urlInput" placeholder="Enter news article URL to verify..." class="url-input">
+                <button id="submitBtn" class="submit-btn">Check Truthfulness</button>
+            </div>
+            
+            <div id="resultContainer" class="result-container hidden">
+                <h2>Verification Results</h2>
+                <div id="resultContent" class="result-content">
+                    <!-- Results will be displayed here -->
+                </div>
+            </div>
+            
+            <!-- History section will be dynamically added by JavaScript -->
+            <div id="historySection" class="history-section">
+                <h3>Recent Submissions</h3>
+                <div id="historyList" class="history-list"></div>
+                <button id="clearHistoryBtn" class="clear-history-btn">Clear History</button>
+            </div>
+        </main>
+        
+        <footer class="glassmorphism-footer">
+            <p>TruthCheck &copy; 2025 - Verify news authenticity</p>
+        </footer>
+    </div>
+    
+    <script src="src/js/ai-analysis.js"></script>
+    <script src="src/js/main.js"></script>
+</body>
+</html>

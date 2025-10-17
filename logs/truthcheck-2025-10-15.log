@@ -1,0 +1,7 @@
+{"timestamp":"2025-10-15T11:15:52.877Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-15T11:30:09.232Z","level":"INFO","message":"Incoming request: GET /favicon.ico","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}
+{"timestamp":"2025-10-15T11:32:44.930Z","level":"INFO","message":"Incoming request: GET /favicon.ico","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}
+{"timestamp":"2025-10-15T11:32:50.677Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}
+{"timestamp":"2025-10-15T11:45:57.464Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-15T11:48:48.869Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}
+{"timestamp":"2025-10-15T11:49:18.767Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}

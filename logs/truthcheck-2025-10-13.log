@@ -1,0 +1,17 @@
+{"timestamp":"2025-10-13T04:34:21.020Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-13T04:36:58.103Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T04:37:41.503Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-13T04:42:23.638Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T04:48:44.437Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T04:49:57.154Z","level":"INFO","message":"Incoming request: GET /favicon.ico","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}
+{"timestamp":"2025-10-13T08:52:19.323Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-13T08:57:54.065Z","level":"INFO","message":"Incoming request: GET /favicon.ico","ip":"::1","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"}
+{"timestamp":"2025-10-13T09:00:19.350Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:26:07.481Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:33:44.003Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:35:00.859Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:35:37.557Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:37:27.515Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
+{"timestamp":"2025-10-13T09:38:05.946Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:39:46.026Z","level":"INFO","message":"Incoming request: POST /api/verify","ip":"::1","userAgent":"axios/1.12.2"}
+{"timestamp":"2025-10-13T09:51:02.532Z","level":"INFO","message":"Server is running on port 3002","port":"3002","environment":"development"}
